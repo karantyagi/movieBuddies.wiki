@@ -16,3 +16,26 @@ For Example:
 A college student can organize a movie party where she wants to show "Star Wars movie" and can create tickets for the event. Users can log in and browse through movie events and book tickets for this event if they want to. They can also vote for requesting a movie of their choice which they would want to watch at an event.
 
 
+-------
+
+## `Potential Human Users`
+
+1. Anonymous - can browse and search movies and movie events
+2. User (regular movie buff looking for a movie party) - can browse and search movies and movie events, can book tickets for movie events, can like and request movies, can view his/her booking history 
+3. Organizer - can create, update or delete movie events and create tickets for the event, can also browse and search movies and movie events
+4. Premium Organizer - can do all that an organizer does, along with viewing exclusive stats and insights like most requested movies, most popular movie genres at past events etc to plan a movie event
+
+## `Potential Domain Objects`
+
+1. Movie
+2. Movie Event
+3. Booking
+4. Ticket
+
+## `Potential APIs usage`
+
+1. TMDB API: For fetching information about movies for the TMDB movie database, and displaying stats like top rated movies, upcoming movies, Now playing movies, most popular movies etc for movie event organizers.
+2. MailGun API: For managing emails - receiving and sending out emails, tracking and validation
+3. Google Web Speech API: for having voice command interactions with the web app
+
+
