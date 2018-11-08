@@ -40,15 +40,15 @@ A college student can organize a movie party where she wants to show "Star Wars 
 
 -------
 
-# Goals Users can Accomplish
+## `Goals Users can Accomplish`
 
-## `Anonymous`
+### `Anonymous`
 * Search Movies
 * View Movie details
 * Search Events
 * View Event details
 
-## `Guest`
+### `Guest`
 * Search Movies
 * View Movie details
 * Like and Request movies, see his requested movie list
@@ -56,7 +56,7 @@ A college student can organize a movie party where she wants to show "Star Wars 
 * View Event details
 * Book tickets for events
 
-## `Organizer`
+### `Organizer`
 * Search Movies
 * View Movie details
 * Like and Request movies, see his requested movie list
@@ -65,7 +65,7 @@ A college student can organize a movie party where she wants to show "Star Wars 
 * Create, Update, Delete events
 * View tickets and their status
 
-## `Premium Organizer`
+### `Premium Organizer`
 * Search Movies
 * View Movie details
 * Like and Request movies, see his requested movie list
