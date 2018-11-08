@@ -21,9 +21,9 @@ A college student can organize a movie party where she wants to show "Star Wars 
 ## `Potential Human Users`
 
 1. __Anonymous__ - can browse and search movies and movie events
-2. User (regular movie buff looking for a movie party) - can browse and search movies and movie events, can book tickets for movie events, can like and request movies, can view his/her booking history 
-3. Organizer - can create, update or delete movie events and create tickets for the event, can also browse and search movies and movie events
-4. Premium Organizer - can do all that an organizer does, along with viewing exclusive stats and insights like most requested movies, most popular movie genres at past events etc to plan a movie event
+2. __User__ (regular movie buff looking for a movie party) - can browse and search movies and movie events, can book tickets for movie events, can like and request movies, can view his/her booking history 
+3. __Organizer__ - can create, update or delete movie events and create tickets for the event, can also browse and search movies and movie events
+4. __Premium Organizer__ - can do all that an organizer does, along with viewing exclusive stats and insights like most requested movies, the most popular movie genres at past events etc to plan a movie event
 
 ## `Potential Domain Objects`
 
