@@ -38,4 +38,58 @@ A college student can organize a movie party where she wants to show "Star Wars 
 2. __[MailGun API](https://www.mailgun.com/email-api)__: For managing emails - receiving and sending out emails, tracking and validation
 3. __[Google Web Speech API](https://developers.google.com/web/updates/2013/01/Voice-Driven-Web-Apps-Introduction-to-the-Web-Speech-API)__: for having voice command interactions with the web app
 
+-------
 
+## Goals Users can Accomplish
+
+## `Anonymous`
+Search Movies
+View Movie details
+Search Events
+View Event details
+
+## `Guest`
+Search Movies
+View Movie details
+Like and Request movies, see his requested movie list
+Search Events
+View Event details
+Book tickets for events
+
+## `Organizer`
+Search Movies
+View Movie details
+Like and Request movies, see his requested movie list
+Search Events
+View Event details
+Create, Update, Delete events
+View tickets and their status
+
+## `Premium Organizer`
+Search Movies
+View Movie details
+Like and Request movies, see his requested movie list
+Search Events
+View Event details
+Create, Update, Delete events
+View tickets and their status
+View stats like most requested movies, movie genres 
+
+## `Relations among users`
+Guests can rate Organizers.
+Organizers can report guests for misconduct or misbehavior to admin.
+Admin can blacklist guest users and delete their account.
+Guests can report organizer for misconduct or misbehavior to admin.
+Admin can blacklist organizers and delete their account.
+
+## `Relations among users and domain objects`
+Organizers can create, cancel or postpone events.
+Users can book and cancel tickets.
+Guest users can request movies (to be shown at an event)
+Users attend events and watch movies at events.
+
+## `Relations among domain objects`
+Events show movies.
+Events have tickets.
+Events have bookings.
+A movie can be shown at multiple events.
