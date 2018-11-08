@@ -20,7 +20,7 @@ A college student can organize a movie party where she wants to show "Star Wars 
 
 ## `Potential Human Users`
 
-1. Anonymous - can browse and search movies and movie events
+1. __Anonymous__ - can browse and search movies and movie events
 2. User (regular movie buff looking for a movie party) - can browse and search movies and movie events, can book tickets for movie events, can like and request movies, can view his/her booking history 
 3. Organizer - can create, update or delete movie events and create tickets for the event, can also browse and search movies and movie events
 4. Premium Organizer - can do all that an organizer does, along with viewing exclusive stats and insights like most requested movies, most popular movie genres at past events etc to plan a movie event
@@ -34,8 +34,8 @@ A college student can organize a movie party where she wants to show "Star Wars 
 
 ## `Potential APIs usage`
 
-1. TMDB API: For fetching information about movies for the TMDB movie database, and displaying stats like top rated movies, upcoming movies, Now playing movies, most popular movies etc for movie event organizers.
-2. MailGun API: For managing emails - receiving and sending out emails, tracking and validation
-3. Google Web Speech API: for having voice command interactions with the web app
+1. __[TMDB API](https://www.themoviedb.org/documentation/api)__: For fetching information about movies for the TMDB movie database, and displaying stats like top rated movies, upcoming movies, Now playing movies, most popular movies etc for movie event organizers.
+2. __[MailGun API](https://www.mailgun.com/email-api)__: For managing emails - receiving and sending out emails, tracking and validation
+3. __[Google Web Speech API](https://developers.google.com/web/updates/2013/01/Voice-Driven-Web-Apps-Introduction-to-the-Web-Speech-API)__: for having voice command interactions with the web app
 
 
