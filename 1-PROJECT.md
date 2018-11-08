@@ -40,56 +40,56 @@ A college student can organize a movie party where she wants to show "Star Wars 
 
 -------
 
-## Goals Users can Accomplish
+# Goals Users can Accomplish
 
 ## `Anonymous`
-Search Movies
-View Movie details
-Search Events
-View Event details
+* Search Movies
+* View Movie details
+* Search Events
+* View Event details
 
 ## `Guest`
-Search Movies
-View Movie details
-Like and Request movies, see his requested movie list
-Search Events
-View Event details
-Book tickets for events
+* Search Movies
+* View Movie details
+* Like and Request movies, see his requested movie list
+* Search Events
+* View Event details
+* Book tickets for events
 
 ## `Organizer`
-Search Movies
-View Movie details
-Like and Request movies, see his requested movie list
-Search Events
-View Event details
-Create, Update, Delete events
-View tickets and their status
+* Search Movies
+* View Movie details
+* Like and Request movies, see his requested movie list
+* Search Events
+* View Event details
+* Create, Update, Delete events
+* View tickets and their status
 
 ## `Premium Organizer`
-Search Movies
-View Movie details
-Like and Request movies, see his requested movie list
-Search Events
-View Event details
-Create, Update, Delete events
-View tickets and their status
-View stats like most requested movies, movie genres 
+* Search Movies
+* View Movie details
+* Like and Request movies, see his requested movie list
+* Search Events
+* View Event details
+* Create, Update, Delete events
+* View tickets and their status
+* View stats like most requested movies, movie genres 
 
 ## `Relations among users`
-Guests can rate Organizers.
-Organizers can report guests for misconduct or misbehavior to admin.
-Admin can blacklist guest users and delete their account.
-Guests can report organizer for misconduct or misbehavior to admin.
-Admin can blacklist organizers and delete their account.
+* Guests can rate Organizers.
+* Organizers can report guests for misconduct or misbehavior to admin.
+* Admin can blacklist guest users and delete their account.
+* Guests can report organizer for misconduct or misbehavior to admin.
+* Admin can blacklist organizers and delete their account.
 
 ## `Relations among users and domain objects`
-Organizers can create, cancel or postpone events.
-Users can book and cancel tickets.
-Guest users can request movies (to be shown at an event)
-Users attend events and watch movies at events.
+* Organizers can create, cancel or postpone events.
+* Users can book and cancel tickets.
+* Guest users can request movies (to be shown at an event)
+* Users attend events and watch movies at events.
 
 ## `Relations among domain objects`
-Events show movies.
-Events have tickets.
-Events have bookings.
-A movie can be shown at multiple events.
+* Events show movies.
+* Events have tickets.
+* Events have bookings.
+* A movie can be shown at multiple events.
