@@ -27,10 +27,10 @@ A college student can organize a movie party where she wants to show "Star Wars 
 
 ## `Potential Domain Objects`
 
-1. Movie
-2. Movie Event
-3. Booking
-4. Ticket
+1. __Movie__ : A movie can be showed at an event or browsed by guest users from a list of movies.
+2. __Movie Event__ : An event can have one or more movies being shown at a get-together among friends or random strangers who wanted to come together for watching a movie in a casual setting instead of a theatre like a park etc.
+3. __Booking__ : A booking represents a transaction whereby a guest user books a ticket for an event.
+4. __Ticket__ : Tickets are created for events. Users can book tickets.
 
 ## `Potential APIs usage`
 
