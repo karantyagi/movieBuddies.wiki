@@ -1,5 +1,5 @@
 ## `USER TO USER`
-* Guest users can rate their host for an event which he/hosted hosted.
+* Guest users can rate their host for an event which he/she hosted.
 * Host have a rating calculated by averaging the ratings given by multiple users.
 
 ---
