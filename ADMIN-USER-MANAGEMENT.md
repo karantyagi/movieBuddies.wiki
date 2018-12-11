@@ -6,7 +6,7 @@ __Password__  : admin
 
 Admin has access to the following User Management functionality : 
 
-1. [View all users]()
+1. [View all users](https://github.com/karantyagi/cs5200_fall2018_HKS/wiki/ADMIN-USER-MANAGEMENT#admin-views-all-users)
 2. [Create a user]()
 3. [Edit and update a user]()
 4. [Change user role]()
