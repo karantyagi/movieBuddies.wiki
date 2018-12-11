@@ -8,9 +8,9 @@ A user who is not logged in !
 Anyone who is browsing the job portal without being logged-in is an anonymous user.<br/>
 The following functionality is open to anonymous users : <br/>
 
-1. [View Movies]()
-2. [Search Movies by keyword]()
-3. [View Movie details]()
+1. [View Movies](https://github.com/karantyagi/cs5200_fall2018_HKS/wiki/FEATURE-REQUIREMENTS#anonymous-user-views-movie-listing)
+2. [Search Movies by keyword](https://github.com/karantyagi/cs5200_fall2018_HKS/wiki/FEATURE-REQUIREMENTS#anonymous-user-searches-movie-by-keyword)
+3. [View Movie details](https://github.com/karantyagi/cs5200_fall2018_HKS/wiki/FEATURE-REQUIREMENTS#anonymous-user-views-movie-details)
 4. [View Events]()
 5. [View Event details]()
 6. [Register]()
