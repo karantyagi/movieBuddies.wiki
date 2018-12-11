@@ -7,10 +7,9 @@ __Password__  : admin
 Admin has access to the following User Management functionality : 
 
 1. [View all users](https://github.com/karantyagi/cs5200_fall2018_HKS/wiki/ADMIN-USER-MANAGEMENT#admin-views-all-users)
-2. [Create a user]()
-3. [Edit and update a user]()
-4. [Change user role]()
-5. [Delete a user]()
+2. [Create a user](https://github.com/karantyagi/cs5200_fall2018_HKS/wiki/ADMIN-USER-MANAGEMENT#admin-creates-a-new-user)
+3. [Edit and update a user](https://github.com/karantyagi/cs5200_fall2018_HKS/wiki/ADMIN-USER-MANAGEMENT#admin-edits-usernamepassword-for-a-user)
+4. [Delete a user](https://github.com/karantyagi/cs5200_fall2018_HKS/wiki/ADMIN-USER-MANAGEMENT#admin-deletes-a-user)
 
 ### `Admin views all users`
 1. Click `Login`
