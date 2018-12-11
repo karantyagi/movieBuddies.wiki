@@ -51,7 +51,10 @@ Click on 'Application_URL/home' ex: http://localhost:4200/home
 
 # `TMDB WEB SERVICE`
 
-## __[Testing The Movie DB API](https://www.themoviedb.org/documentation/api)__
+## __[TMDB Api](https://www.themoviedb.org/documentation/api)__
+
+### `Movie list and movie details are fetched using the TMDB Api`
+<br>
 
 ## `Anonymous user views movie listing`
 
