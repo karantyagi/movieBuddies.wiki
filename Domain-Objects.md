@@ -57,13 +57,9 @@
 * Tickets are created for events.
 * Users can book 1 or many tickets for an event
 ### `Attributes`
-* __name (String)__ : Event's name
-* __movies (String)__ : A comma exasperated list of movie names that will be shown at the event
-* __date (String)__ : Average movie rating (out of 10)
-* __time (String)__ : link to movie's poster
-* __location (String)__ : link to movie's website
-* __maxTickets (String)__ : Maximum number of tickets available for the event
-* __user (String - a user id, ObjectId)__ : the ID of the user who has created the event
+* __booking (String - a booking id, ObjectId)__ : the ID of the booking under which the ticket has been created
+* __event (String - a event id, ObjectId)__ : the ID of the event for which the ticket was booked
+* __user (String - a user id, ObjectId)__ : the ID of the user who has booked the ticket
 ### `Relationships`
 * 1 Event can have one or more tickets
 * Users can book 1 or many tickets for an event
