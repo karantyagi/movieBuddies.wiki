@@ -1,0 +1,15 @@
+# `HOMEPAGE`
+
+# `LOGIN`
+
+# `REGISTER`
+
+# `PROFILE`
+
+# `SEARCH`
+
+# `SEARCH RESULTS`
+
+# `DETAILS VIEW`
+
+# `TMDB WEB SERVICE`
