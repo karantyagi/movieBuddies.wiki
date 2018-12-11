@@ -6,21 +6,51 @@ __Username__ : bob
 <br/>
 __Password__  : bob
 ## `Description`
-Alice is previously registered as a `Job Seeker`. <br/>
-`Job Seeker` can :
+bob is previously registered as a `Host`. <br/>
+`Host` can :
 1. Login
 2. View Profile
-3. Edit and update personal information under Profile
-4. Add, Edit, Update, Delete `Experiences` under Profile
-5. Add, Edit, Update, Delete `Education` under Profile
-6. Search Jobs
-7. View Job details
-8. Save Jobs
-9. Apply to Jobs
-10. View Applied Jobs and Saved Jobs on `DashBoard`
-11. Raise Request for Premium membership (for becoming a Premium User)
+4. Add, Edit, Update, Delete `Event`
 
-## `Demo`
 
-### `User raises premium membership request`
+
+### `User creates domain object`
+Host creates an Event
+
+1. Click `Login`
+2. Login as bob (username : bob, password : bob)
+3. Click `Dashboard` tab in nav-bar
+4. Click on `create event` button
+4. Fill in event details.
+5. Click on `Create Event` button.
+6. Event is created.
+
+
+
+### `User deletes domain object`
+Host deletes a Event
+1. Click `Login`
+2. Login as bob (username : bob, password : bob)
+3. Click `Dashboard` tab in nav-bar
+4. All events are displayed under My Event Heading.
+5. Click on the delete icon next to event event to be deleted.
+
+### `User updates domain object`
+Host updates a Event
+1. Click `Login`
+2. Login as bob (username : bob, password : bob)
+3. Click `Dashboard` tab in nav-bar
+4. All events are displayed under My Event Heading.
+5. Click on the event to update.
+6. Update event details
+8. Click on update event.
+
+
+### `User views list of domain object`
+Host views his Event
+
+1. Click `Login`
+2. Login as bob (username : bob, password : bob)
+3. Click `Dashboard` tab in nav-bar
+4. All events are displayed under My Event Heading.
 
