@@ -24,14 +24,13 @@
 * Host user and Admin user can create events.
 * A movie can be showed at an event.
 ### `Attributes`
-* title (String) : Movie's title
-* overview (String) : Movie's plot or a short summary
-* release_date (String) : Movie's release date
-* rating (String) : Average movie rating (out of 10)
-* poster_url (String) : link to movie's poster
-* homepage_url (String) : link to movie's website
-* status (String) : Whether movie is upcoming or released
-* user (String - a user id, ObjectId) : the ID of the user who has requested the movie
+* __name (String)__ : Event's name
+*__ movies (String)__ : A comma exasperated list of movie names that will be shown at the event
+* __date (String)__ : Average movie rating (out of 10)
+* __time (String)__ : link to movie's poster
+* __location (String)__ : link to movie's website
+* __maxTickets (String)__ : Maximum number of tickets available for the event
+* __user (String - a user id, ObjectId)__ : the ID of the user who has created the event
 ### `Relationships`
 * 1 Event can have one or more movies
 * 1 Event can have zero or more bookings
