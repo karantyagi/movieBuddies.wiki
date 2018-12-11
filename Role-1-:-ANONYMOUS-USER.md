@@ -19,10 +19,20 @@ The following functionality is open to anonymous users : <br/>
 ---
 
 ### `Register`
-1) Click `Sign Up`
-2) Register with role as `Job Seeker`
+1) Click `Register` tab on nav bar.
+2) Register with role as `Guest` or `Host`
 
 ### `Login`
-1) Click `Sign Up`
-2) Register with role as `Job Seeker`
+1) Click `Login` tab on nav bar.
+2) Login if you are already registered.
 
+### `Anonymous user views Events listing`
+
+1. Click `Events` tab on nav bar
+2. You are redirected to `event-list` page which shows the all the events as a list.
+
+### `Anonymous user views Event details`
+
+1. Click `Events` tab on nav bar
+2. You are redirected to `event-list` page which shows the all the events as a list.
+3. Click an event name from the list of events to see its details.
