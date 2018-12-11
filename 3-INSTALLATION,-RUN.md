@@ -3,7 +3,7 @@
 ## `Movie Buddies App`
 1. Clone `https://github.com/karantyagi/cs5200_fall2018_HKS`
 2. Go to the cloned repository and run `npm install`
-3. Run `ng serve`
+3. Run `ng serve --open`
 
 ## `Server`
 1. Clone `https://github.com/karantyagi/movie-buddies-node-server`
