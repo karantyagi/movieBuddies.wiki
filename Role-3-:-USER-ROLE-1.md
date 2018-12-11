@@ -4,7 +4,7 @@ __Username__ : alice
 <br/>
 __Password__  : alice
 ## `Description`
-Alice is previously registered as a `JGuest`. <br/>
+Alice is previously registered as a `Guest`. <br/>
 `Guest` can :
 1. Login
 2. View Profile
