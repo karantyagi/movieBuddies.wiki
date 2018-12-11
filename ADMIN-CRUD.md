@@ -38,4 +38,6 @@ Admin has access to the following Event Management(`Domain Object`) functionalit
 ### `Admin deletes an event`
 1. Click `Login`
 2. Login as admin (username : admin, password : admin)
-3. Click `Download` tab in nab-bar
+3. Click `Dashboard` tab in nav-bar
+4. All events are listed below
+5. Click on the delete button for the event you want to delete.
