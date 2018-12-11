@@ -18,5 +18,5 @@ __3. [User to Domain Object Relation](https://github.com/karantyagi/cs5200_fall2
 __4. [User to Domain Object One to Many Relation](https://github.com/karantyagi/cs5200_fall2018_HKS/wiki/Use-Case-4-:-User-to-Domain-Object-1-to-Many-Relation)__ <br/>
 __5. [Remote API](https://github.com/karantyagi/cs5200_fall2018_HKS/wiki/Use-Case-5-:-Remote-API)__
 
---
- [Domain Object](https://github.com/karantyagi/cs5200_fall2018_HKS/wiki/Domain-Objects)__ <br/>
+---
+ __[Domain Object](https://github.com/karantyagi/cs5200_fall2018_HKS/wiki/Domain-Objects)__ <br/>
