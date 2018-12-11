@@ -11,7 +11,7 @@ The following functionality is open to anonymous users : <br/>
 1. [View Movies]()
 2. [Search Movies by keyword]()
 3. [View Movie details]()
-4. [View Events]
+4. [View Events]()
 5. [View Event details]()
 6. [Register]()
 7. [Login]()
