@@ -7,8 +7,6 @@ __2. [ADMIN USER](https://github.com/karantyagi/cs5200_fall2018_HKS/wiki/Role-2-
 __3. [USER ROLE 1 - Guest user](https://github.com/karantyagi/cs5200_fall2018_HKS/wiki/Role-3-:-USER-ROLE-1)__ <br/>
 __4. [USER ROLE 2 - Host user](https://github.com/karantyagi/cs5200_fall2018_HKS/wiki/Role-4-:-USER-ROLE-2)__ <br/>
 __5. [USER ROLE 3 - Premium Host user](https://github.com/karantyagi/cs5200_fall2018_HKS/wiki/Role-5-:-USER-ROLE-3)__ <br/>
-__6. [ADDITIONAL USER - Unverified Recruiter (verification pending)](https://github.com/karantyagi/cs5200_fall2018_HKS/wiki/Role-6-:-ADDITIONAL-USER)__ <br/>
-
 ---
 
 ## `Use Cases`
