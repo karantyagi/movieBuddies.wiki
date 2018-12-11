@@ -2,7 +2,9 @@
 
 # `HOMEPAGE`
 Start application by running **Run `ng serve --open`**
+<br>
 or 
+<br>
 Click on 'Application_URL/home' ex: http://localhost:4200/home
 
 # `LOGIN`
