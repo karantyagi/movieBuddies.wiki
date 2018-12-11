@@ -14,8 +14,8 @@ Admin has access to the following Event Management(`Domain Object`) functionalit
 ### `Admin views all events created by him/her`
 1. Click `Login`
 2. Login as admin (username : admin, password : admin)
-3. Click `Dashboard` tab in nab-bar
-4. All events created by admin appear appear under `My events`
+3. Click `Dashboard` tab in nav-bar
+4. All events are listed below
 
 ### `Admin creates a new event`
 1. Click `Login`
