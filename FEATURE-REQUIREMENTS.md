@@ -1,16 +1,53 @@
+
+
 # `HOMEPAGE`
+Start application by running **Run `ng serve --open`**
+or 
+Click on 'Application_URL/home' ex: http://localhost:4200/home
 
 # `LOGIN`
+1) Click `Login` tab on nav bar.
+2) Login if you are already registered.
 
 # `REGISTER`
+1) Click `Register` tab on nav bar.
+2) Register with role as `Guest` or `Host`
 
 # `PROFILE`
+1) Login into application
+2) Click on `Profile` tab on nav bar.
 
 # `SEARCH`
+1) Login into application
+2) Click on `Movies` tab on nav bar.
+3) Enter movie to be searched in text box.
+4) Click on `Search` button
 
 # `SEARCH RESULTS`
+1) Login into application
+2) Click on `Movies` tab on nav bar.
+3) Enter movie to be searched in text box.
+4) Click on `Search` button
+5) Search results are displayed on the screen below.
 
 # `DETAILS VIEW`
+## Movie Details
+1) Login into application
+2) Click on `Movies` tab on nav bar.
+3) Enter movie to be searched in text box.
+4) Click on `Search` button
+5) Search results are displayed on the screen below.
+6) Click on any movie name.
+7) Movie details are displayed.
+
+## Event Details
+1) Login into application
+2) Click on `Events` tab on nav bar.
+5) Event list is displayed on the screen below.
+6) Click on any event name.
+7) Event details are displayed.
+
+
 
 # `TMDB WEB SERVICE`
 
