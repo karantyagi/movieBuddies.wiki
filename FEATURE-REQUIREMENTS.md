@@ -46,7 +46,7 @@ Click on 'Application_URL/home' ex: http://localhost:4200/home
 5) Event list is displayed on the screen below.
 6) Click on any event name.
 7) Event details are displayed.
-
+<br>
 
 
 # `TMDB WEB SERVICE`
