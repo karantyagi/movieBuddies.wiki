@@ -11,7 +11,7 @@ The following functionality is open to anonymous users : <br/>
 1. [View Movies](https://github.com/karantyagi/cs5200_fall2018_HKS/wiki/FEATURE-REQUIREMENTS#anonymous-user-views-movie-listing)
 2. [Search Movies by keyword](https://github.com/karantyagi/cs5200_fall2018_HKS/wiki/FEATURE-REQUIREMENTS#anonymous-user-searches-movie-by-keyword)
 3. [View Movie details](https://github.com/karantyagi/cs5200_fall2018_HKS/wiki/FEATURE-REQUIREMENTS#anonymous-user-views-movie-details)
-4. [View Events]()
+4. [View Events](https://github.com/karantyagi/cs5200_fall2018_HKS/wiki/Role-1-:-ANONYMOUS-USER#anonymous-user-views-events-listing)
 5. [View Event details]()
 6. [Register]()
 7. [Login]()
