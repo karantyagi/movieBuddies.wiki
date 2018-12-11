@@ -53,8 +53,7 @@ Click on 'Application_URL/home' ex: http://localhost:4200/home
 
 ## __[TMDB Api](https://www.themoviedb.org/documentation/api)__
 
-### `Movie list and movie details are fetched using the TMDB Api`
-<br>
+Movie list and movie details are fetched using the TMDB Api
 
 ## `Anonymous user views movie listing`
 
