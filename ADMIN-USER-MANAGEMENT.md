@@ -42,8 +42,3 @@ Admin has access to the following User Management functionality :
 3. Click `Admin` tab in nav-bar
 4. Click `User Management` to view the list of all users.
 5. Click `delete` icon next to the user you want to delete.
-
-### `Admin changes role for a user`
-1. Click `Login`
-2. Login as admin (username : admin, password : admin)
-3. Click `Admin` tab in nab-bar
