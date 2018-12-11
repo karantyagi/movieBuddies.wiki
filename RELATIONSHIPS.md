@@ -30,7 +30,7 @@ A guest user can follow other guest users.
 ### `Guest User follows a new Guest users`
 
 
-### `User views all the Guest users`
+### `Guest User unfollows a User`
 
 ---
 
