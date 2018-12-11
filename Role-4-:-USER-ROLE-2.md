@@ -1,6 +1,6 @@
 # __`USER ROLE 2 - bob`__
 
-## `Premium User`
+## `Host`
 
 __Username__ : bob
 <br/>
