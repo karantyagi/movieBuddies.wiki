@@ -18,8 +18,8 @@ Admin has access to the following functionality :
 
 ## `Use Cases`
 
-### `User creates domain object`
-Admin creates a booking
+### `Admin creates domain object`
+ Admin creates a booking
 
 1. Click `Login`
 2. Login as admin (username : admin, password : admin)
@@ -30,33 +30,34 @@ Admin creates a booking
 7. Click on book event.
 8. Event booked message is displayed.
 
-
-### `User deletes domain object`
-Admin deletes a booking
+### `Admin deletes domain object`
+Admin deletes an event
 1. Click `Login`
 2. Login as admin (username : admin, password : admin)
 3. Click `Dashboard` tab in nav-bar
-4. Click on View Event Bookings button.
-5. A List of all events booked is displayed.
-6. Click on the delete icon next to event booking to be deleted.
+4. Events created by admin are displayed under my events.
+5. Click on the delete icon next to event to delete it.
 
 ### `User updates domain object`
-Admin updates a booking
+Admin updates an event
 1. Click `Login`
 2. Login as admin (username : admin, password : admin)
 3. Click `Dashboard` tab in nav-bar
-4. Click on View Event Bookings button.
-5. A List of all events booked is displayed.
-6. Click on the event to update.
-7. Update ticket details on right side
-8. Click on update booking.
+4. Events created by admin are displayed under my events.
+5. Click on an event to open it in edit mode.
+5. Edit event details
+6. Click on `update` to update the event.
 
-
-### `User views list of domain object`
-Admin views his bookings
+### `Admin views list of domain object`
+Admin views his events
 1. Click `Login`
 2. Login as admin (username : admin, password : admin)
 3. Click `Dashboard` tab in nav-bar
-4. Click on View Event Bookings button.
-5. A List of all events booked is displayed.
+4. Events created by admin are displayed under my events.
+
+---
+
+> Note : More usecases related to admin
+* Add, Edit, Update, Delete `Event` - [CRUD a Domain object](https://github.com/karantyagi/cs5200_fall2018_HKS/wiki/ADMIN-DOMAIN-OBJECT-CRUD)
+* Add, Edit, Update, Delete `Users` - [CRUD User objects](https://github.com/karantyagi/cs5200_fall2018_HKS/wiki/ADMIN-USER-MANAGEMENT)
 
