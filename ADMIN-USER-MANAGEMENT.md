@@ -14,7 +14,7 @@ Admin has access to the following User Management functionality :
 ### `Admin views all users`
 1. Click `Login`
 2. Login as admin (username : admin, password : admin)
-3. Click `Admin` tab in nav-bar
+3. Click `User Management` tab in nav-bar
 4. Click `User Management` to view the list of all users.
 
 ### `Admin creates a new user`
@@ -29,7 +29,7 @@ Admin has access to the following User Management functionality :
 ### `Admin edits username/password for a user`
 1. Click `Login`
 2. Login as admin (username : admin, password : admin)
-3. Click `Admin` tab in nav-bar
+3. Click `User Management` tab in nav-bar
 4. Click `User Management` to view the list of all users.
 5. Click edit icon next to the user you want to edit.
 6. User details are populated in the text boxes above.
@@ -38,6 +38,6 @@ Admin has access to the following User Management functionality :
 ### `Admin deletes a user`
 1. Click `Login`
 2. Login as admin (username : admin, password : admin)
-3. Click `Admin` tab in nav-bar
+3. Click `User Management` tab in nav-bar
 4. Click `User Management` to view the list of all users.
 5. Click `delete` icon next to the user you want to delete.
