@@ -16,7 +16,7 @@ Admin has access to the following functionality :
 
 ---
 
-## `Use cases`
+## > `Use Cases`
 
 ### `User creates domain object`
 Admin creates a booking
