@@ -19,4 +19,10 @@ __4. [User to Domain Object One to Many Relation](https://github.com/karantyagi/
 __5. [Remote API](https://github.com/karantyagi/cs5200_fall2018_HKS/wiki/Use-Case-5-:-Remote-API)__
 
 ---
- __[Domain Object](https://github.com/karantyagi/cs5200_fall2018_HKS/wiki/Domain-Objects)__ <br/>
+ ## `__[Domain Objects](https://github.com/karantyagi/cs5200_fall2018_HKS/wiki/Domain-Objects)__ <br/>`
+
+---
+
+__Access the App :__ [Movie Buddies App](https://movie-buddies-client.herokuapp.com/home)
+
+---
