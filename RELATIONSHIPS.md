@@ -97,7 +97,7 @@ Premium Host adds a requested movie to the Event
 * User can be a Host or Guest.
 * While registering we differentiate the user based on role by selecting a `role` during registration.
 
-### `Register `Guest` or `Host` user
+### `Register` `Guest` or `Host` user
 On homepage, click `Register`, and select the appropriate role
  
 * Only `Guest` user can see the `Movie Buff` tab on nav bar, `Movie Buff` tab is unavailable for `Host` user.
