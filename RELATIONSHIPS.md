@@ -16,12 +16,18 @@
 1. Click `Login`
 2. Login as alice (username : alice, password : alice)
 3. Click `Movie Buffs` tab in nav-bar
-
-5. Click on `Find and follow new users` button on the right 
-6. Event details is displayed.
-7. Click on book event.
+4. Click `follow` to start following a guest user <br>
+OR <br>
+5. Click `Dashboard` tab in nav-bar
+6. In the `My Buddies` section, click on `Find and follow new users` button on the right 
+7. Click `follow` to start following a guest user
 
 ### `Guest User unfollows a User`
+1. Click `Login`
+2. Login as alice (username : alice, password : alice)
+3. Click `Dashboard` tab in nav-bar
+4. In the `My Buddies` section, list of all guest users followed by this guest appears.
+5. Click `unfollow` to unfollow a guest user
 
 ---
 
