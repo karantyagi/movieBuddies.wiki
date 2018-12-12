@@ -61,3 +61,4 @@ Admin views his events
 * Add, Edit, Update, Delete `Event` - [CRUD a Domain object](https://github.com/karantyagi/cs5200_fall2018_HKS/wiki/ADMIN-DOMAIN-OBJECT-CRUD)
 * Add, Edit, Update, Delete `Users` - [CRUD User objects](https://github.com/karantyagi/cs5200_fall2018_HKS/wiki/ADMIN-USER-MANAGEMENT)
 
+---
