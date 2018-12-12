@@ -85,14 +85,19 @@ Premium Host adds a requested movie to the Event
 3. Click `Dashboard` tab in nav-bar
 4. Click on `create event` button
 5. All requested movies are listed under "Add Movies (From the list of - Most requested movies by all guests)"
-6. Directly add or delete requested movie from list to event
-7. Newly added movie shows up in the `movies` textbox for the event 
-8. Click on `Create Event` button. 
+6. Add movie named `Aquaman` from requested movie list to event
+7. Newly added movie (`Aquaman`) shows up in the `movies` textbox for the event 
+8. Click on `Create Event` button.
+9. Create multiple events with `Aquaman` movie in this way. 
 
 ---
 
 ## `GENERALIZATION`
 
 * User can be a Host or Guest.
-* While registering we differentiate the user based on role by selecting a `role` during registration. 
+* While registering we differentiate the user based on role by selecting a `role` during registration.
+
+### `Register `Guest` or `Host` user
+On homepage, click `Register`, and select the appropriate role
+ 
 * Only `Guest` user can see the `Movie Buff` tab on nav bar, `Movie Buff` tab is unavailable for `Host` user.
