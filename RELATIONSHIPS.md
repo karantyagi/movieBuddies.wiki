@@ -1,6 +1,16 @@
 ## `USER TO USER`
-* Guest users can rate their host for an event which he/she hosted.
-* Host have a rating calculated by averaging the ratings given by multiple users.
+* Guest users can follow and unfolow other guest users.
+
+### `Guest User views all the Guest users`
+
+
+### `Guest User views all the Guest users that he is following`
+
+
+### `Guest User follows a new Guest users`
+
+
+### `Guest User unfollows a User`
 
 ---
 
@@ -35,22 +45,6 @@
 ## `MANY TO MANY`
 
 ### `Event to Movie`
-
----
-
-## `SELF REFERENTIAL`
-A guest user can follow other guest users.
-
-### `Guest User views all the Guest users`
-
-
-### `Guest User views all the Guest users that he is following`
-
-
-### `Guest User follows a new Guest users`
-
-
-### `Guest User unfollows a User`
 
 ---
 
