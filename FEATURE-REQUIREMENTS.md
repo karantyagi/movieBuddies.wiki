@@ -1,11 +1,12 @@
 
 
 # `HOMEPAGE`
-Start application by running **Run `ng serve --open`**
-<br>
-or 
-<br>
-Click on 'Application_URL/home' ex: http://localhost:4200/home
+* https://movie-buddies-client.herokuapp.com/home
+<br/>
+OR
+<br/> 
+* After installing the application locally, start application by running `ng serve --open`
+* Click on 'localhost:<port_number_for_angular_app>/home' ex: `http://localhost:4200/home`
 
 # `LOGIN`
 1) Click `Login` tab on nav bar.
