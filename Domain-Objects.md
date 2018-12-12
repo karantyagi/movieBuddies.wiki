@@ -1,6 +1,6 @@
 # `Domain Objects`
 
-## `1> Movie`
+## `1) Movie`
 * We are storing movies requested by users in our database, as and when they request a movie. The Movie DB web service is used for searching and listing movies.
 * User can browse movies, search for latest movies, and can request movies
 * A movie can be showed at an event.
@@ -19,7 +19,7 @@
 
 ---
 
-## `2> Event`
+## `2) Event`
 *  An event can have one or more movies being shown at a get-together among friends or random strangers who wanted to come together for watching a movie in a casual setting instead of a theater like a park etc.
 * Host user and Admin user can create events.
 * A movie can be showed at an event.
@@ -38,7 +38,7 @@
 
 ---
 
-## `3> Booking`
+## `3) Booking`
 * A booking represents a transaction whereby a guest user books a ticket for an event
 * Guest can do bookings for events.
 ### `Attributes`
@@ -53,7 +53,7 @@
 
 ---
 
-## `4> Ticket`
+## `4) Ticket`
 * Tickets are created for events.
 * Users can book 1 or many tickets for an event
 ### `Attributes`
