@@ -23,8 +23,9 @@
 # `SEARCH`
 1) Login into application
 2) Click on `Movies` tab on nav bar.
-3) Enter movie to be searched in text box.
+3) Enter movie to be searched in text box, for example `avengers`
 4) Click on `Search` button
+* https://movie-buddies-client.herokuapp.com/movie-list/1
 
 # `SEARCH RESULTS`
 1) Login into application
