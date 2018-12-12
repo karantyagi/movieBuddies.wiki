@@ -50,4 +50,6 @@
 
 ## `GENERALIZATION`
 
-### host, guest
+* User can be a Host or Guest.
+* While registering we differentiate the user based on role by selecting a `role` during registration. 
+* Only `Guest` user can see the `Movie Buff` tab on nav bar, `Movie Buff` tab is unavailable for `Host` user.
