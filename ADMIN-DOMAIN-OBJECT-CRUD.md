@@ -6,10 +6,10 @@ __Password__  : admin
 
 Admin has access to the following Event Management(`Domain Object`) functionality : 
 
-1. [View all events created by admin]()
-2. [Create a new event]()
-3. [Edit and update an event]()
-4. [Delete an event]()
+1. [View all events created by admin](https://github.com/karantyagi/cs5200_fall2018_HKS/wiki/ADMIN-DOMAIN-OBJECT-CRUD#admin-views-all-events-created-by-himher)
+2. [Create a new event](https://github.com/karantyagi/cs5200_fall2018_HKS/wiki/ADMIN-DOMAIN-OBJECT-CRUD#admin-creates-a-new-event)
+3. [Edit and update an event](https://github.com/karantyagi/cs5200_fall2018_HKS/wiki/ADMIN-DOMAIN-OBJECT-CRUD#admin-edits-an-event)
+4. [Delete an event](https://github.com/karantyagi/cs5200_fall2018_HKS/wiki/ADMIN-DOMAIN-OBJECT-CRUD#admin-deletes-an-event)
 
 ### `Admin views all events created by him/her`
 1. Click `Login`
