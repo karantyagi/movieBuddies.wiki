@@ -1,10 +1,8 @@
 
 
 # `HOMEPAGE`
-* https://movie-buddies-client.herokuapp.com/home
-<br/>
-OR
-<br/> 
+* https://movie-buddies-client.herokuapp.com/home <br>
+ OR <br>
 * After installing the application locally, start application by running `ng serve --open`
 * Click on 'localhost:<port_number_for_angular_app>/home' ex: `http://localhost:4200/home`
 
