@@ -3,15 +3,20 @@ __Username__ : admin
 <br/>
 __Password__  : admin
 ## `Description`
-Admin can :
+
+Admin has access to the following functionality : 
+
 1. Login 
-2. View all movie, search movies, see movie details
-3. View all event on the portal, see event details
-3. Add, Edit, Update, Delete `Event` - [CRUD Domain object](https://github.com/karantyagi/cs5200_fall2018_HKS/wiki/ADMIN-CRUD)
-4. Add, Edit, Update, Delete `Users` - [CRUD User object](https://github.com/karantyagi/cs5200_fall2018_HKS/wiki/ADMIN-USER-MANAGEMENT)
-5. Add, Edit, Update, Delete `Booking`
+2. View all movies, search movies (by keyword), see movie details
+3. View all events posted on the app, see event details
+3. Add, Edit, Update, Delete `Event` - [CRUD a Domain object](https://github.com/karantyagi/cs5200_fall2018_HKS/wiki/ADMIN-DOMAIN-OBJECT-CRUD)
+4. Add, Edit, Update, Delete `Users` - [CRUD User objects](https://github.com/karantyagi/cs5200_fall2018_HKS/wiki/ADMIN-USER-MANAGEMENT)
+5. Book an event (Create, Update, Delete a `Booking`)
+6. Request Movies
 
+---
 
+## `USECASES`
 
 ### `User creates domain object`
 Admin creates a booking
