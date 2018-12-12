@@ -33,35 +33,61 @@ OR <br>
 
 ## `USER TO DOMAIN`
 
-### `Guest User creates a booking`
+### [`Guest User creates a booking`](https://github.com/karantyagi/cs5200_fall2018_HKS/wiki/Role-3-:-USER-ROLE-1#user-creates-domain-object)
 
 ### `Guest user requests a movie`
+1. Click `Login`
+2. Login as alice (username : alice, password : alice)
+3. Click `Movies` tab in nav-bar
+4. A List of all movies is displayed, search for movies if needed
+5. Click on a movie in the list to see its details
+6. On the movie details page click `Request Movie` button to request that movie.
+7. Click on book event.
 
-### `Host creates an event`
+### [`Host creates an event`](https://github.com/karantyagi/cs5200_fall2018_HKS/wiki/Role-4-:-USER-ROLE-2#user-creates-domain-object)
 
 ---
 
 ## `DOMAIN TO DOMAIN`
 
 ### `Add requested movie to event`
+Premium Host adds a requested movie to the Event
+1. Click `Login`
+2. Login as charlie (username : charlie, password : charlie)
+3. Click `Dashboard` tab in nav-bar
+4. Click on `create event` button
+5. All requested movies are listed under "Add Movies (From the list of - Most requested movies by all guests)"
+6. Directly add or delete requested movie from list to event
+7. Newly added movie shows up in the `movies` textbox for the event 
+8. Click on `Create Event` button. 
 
-### `Create booking for event`
+### [`Create booking for event`](https://github.com/karantyagi/cs5200_fall2018_HKS/wiki/Role-3-:-USER-ROLE-1#user-creates-domain-object)
 
 ---
 
 ## `ONE TO MANY`
 
-### `One Guest user can request many movies`
+### `One Guest user can request many movies`()
 
-### `One Guest user can book tickets for multiple events`
+### `One Guest user can book tickets for multiple events`(https://github.com/karantyagi/cs5200_fall2018_HKS/wiki/Role-3-:-USER-ROLE-1#user-creates-domain-object)
 
-### `One Host user can create multiple events`
+### [`One Host user can create multiple events`](https://github.com/karantyagi/cs5200_fall2018_HKS/wiki/Role-4-:-USER-ROLE-2#user-creates-domain-object)
 
 ---
 
 ## `MANY TO MANY`
 
-### `Event to Movie`
+### `Add many movies to an Event & add one movie to many events`
+
+Premium Host adds a requested movie to the Event
+1. Click `Login`
+2. Login as charlie (username : charlie, password : charlie)
+3. Click `Dashboard` tab in nav-bar
+4. Click on `create event` button
+5. All requested movies are listed under "Add Movies (From the list of - Most requested movies by all guests)"
+6. Directly add or delete requested movie from list to event
+7. Newly added movie shows up in the `movies` textbox for the event 
+8. Click on `Create Event` button. 
 
 ---
 
