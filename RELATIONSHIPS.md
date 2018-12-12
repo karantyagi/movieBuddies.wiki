@@ -6,17 +6,35 @@
 
 ## `USER TO DOMAIN`
 
+### `Guest User creates a booking`
+
+### `Guest user requests a movie`
+
+### `Host creates an event`
+
 ---
 
 ## `DOMAIN TO DOMAIN`
+
+### `Add requested movie to event`
+
+### `Create booking for event`
 
 ---
 
 ## `ONE TO MANY`
 
+### `One Guest user can request many movies`
+
+### `One Guest user can book tickets for multiple events`
+
+### `One Host user can create multiple events`
+
 ---
 
 ## `MANY TO MANY`
+
+### `Event to Movie`
 
 ---
 
@@ -37,3 +55,5 @@ A guest user can follow other guest users.
 ---
 
 ## `GENERALIZATION`
+
+### host, guest
