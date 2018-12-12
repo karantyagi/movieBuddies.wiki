@@ -3,7 +3,7 @@ __Username__ : admin
 <br/>
 __Password__  : admin
 ## `Description`
-Host can :
+Admin can :
 1. Login
 2. Search movie
 3. Add, Edit, Update, Delete `Event`
