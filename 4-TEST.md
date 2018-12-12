@@ -16,5 +16,8 @@ __5. [USER ROLE 3 - Premium Host user](https://github.com/karantyagi/cs5200_fall
 
 
 ---
-__[Domain Objects](https://github.com/karantyagi/cs5200_fall2018_HKS/wiki/Domain-Objects)__ <br/>
+
+## `Domain Objects`
+
+__[Domain Objects Description](https://github.com/karantyagi/cs5200_fall2018_HKS/wiki/Domain-Objects)__ <br/>
 
