@@ -9,13 +9,15 @@
 # `LOGIN`
 1) Click `Login` tab on nav bar.
 2) Login if you are already registered.
+* https://movie-buddies-client.herokuapp.com/login
 
 # `REGISTER`
 1) Click `Register` tab on nav bar.
 2) Register with role as `Guest` or `Host`
+* https://movie-buddies-client.herokuapp.com/register
 
 # `PROFILE`
-1) Login into application
+1) Login into application as `Guest` or `Host`
 2) Click on `Profile` tab on nav bar.
 
 # `SEARCH`
