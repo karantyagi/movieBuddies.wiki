@@ -67,7 +67,7 @@ Premium Host adds a requested movie to the Event
 
 ## `ONE TO MANY`
 
-### `One Guest user can request many movies`(https://github.com/karantyagi/cs5200_fall2018_HKS/wiki/RELATIONSHIPS#guest-user-requests-a-movie)
+### [`One Guest user can request many movies`](https://github.com/karantyagi/cs5200_fall2018_HKS/wiki/RELATIONSHIPS#guest-user-requests-a-movie)
 
 ### [`One Guest user can book tickets for multiple events`](https://github.com/karantyagi/cs5200_fall2018_HKS/wiki/Role-3-:-USER-ROLE-1#user-creates-domain-object)
 
