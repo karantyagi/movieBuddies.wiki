@@ -7,10 +7,10 @@ __Username__ : bob
 __Password__  : bob
 ## `Description`
 bob is previously registered as a `Host`. <br/>
-`Host` can :
+Host can :
 1. Login
 2. View Profile
-4. Add, Edit, Update, Delete `Event`
+3. Add, Edit, Update, Delete `Event`
 
 
 
@@ -21,9 +21,9 @@ Host creates an Event
 2. Login as bob (username : bob, password : bob)
 3. Click `Dashboard` tab in nav-bar
 4. Click on `create event` button
-4. Fill in event details.
-5. Click on `Create Event` button.
-6. Event is created.
+5. Fill in event details.
+6. Click on `Create Event` button.
+7. Event is created.
 
 
 
@@ -43,7 +43,7 @@ Host updates a Event
 4. All events are displayed under My Event Heading.
 5. Click on the event to update.
 6. Update event details
-8. Click on update event.
+7. Click on update event.
 
 
 ### `User views list of domain object`
